@@ -9,6 +9,7 @@
 
 ## Current Projects
 
+-  Duck Engine - Work in Progress
 -  🛠️ **[Duck Analytics](https://github.com/SrWalkerB/duck-migration-mongo-tools-app)** - Alternative opensource Metabase and PowerBi for create analytics
 -  📝 **[Transcribe](https://transcribeapp.space)** - transcribe video to text in app offline free
 -  ⏲️ **[Duck Pomodoro](https://duck-pomodoro.vercel.app)** - Pomodoro app offline
