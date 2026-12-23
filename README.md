@@ -31,6 +31,8 @@
 ## 🤝 Open source contributions
 
 - [**Romeu SQL**](https://github.com/srviniaviz/romeu-sql), a desktop SQL workspace (Tauri + React): [merged PRs](https://github.com/srviniaviz/romeu-sql/pulls?q=is%3Apr+author%3ASrWalkerB+is%3Amerged) for user permissions, Linux in-app updates and Linux releases
+- [**Fast Record**](https://github.com/srviniaviz/fast-recorder), a tray screen recorder for Windows (C++): [merged PRs](https://github.com/srviniaviz/fast-recorder/pulls?q=is%3Apr+author%3ASrWalkerB+is%3Amerged) for AV1 on AMD, a microphone audio fix, recording feedback in the tray and an in-app window picker
+- [**Greenwallet**](https://github.com/MeAjudaDev/greenwallet-node-receitas), a finance API in TypeScript: [merged PRs](https://github.com/MeAjudaDev/greenwallet-node-receitas/pulls?q=is%3Apr+author%3ASrWalkerB+is%3Amerged) for date filtering, route tests and transaction fixes
 
 ## 🧪 Other projects & demos
 
@@ -41,3 +43,4 @@
 - [**duck-whiteboard**](https://github.com/SrWalkerB/duck-whiteboard): hand-drawn style whiteboard for system design
 - [**rust-disc-image**](https://github.com/SrWalkerB/rust-disc-image): Rust libraries for reading optical disc images
 - [**tv-pai**](https://github.com/SrWalkerB/tv-pai): phone remote for my parents' Fire TV Stick and LG TV
+- [**Rinha de Backend 2026**](https://github.com/SrWalkerB/rinha-de-backend-2026-c-api-): my competition entry, a fraud detection API and load balancer written in C
