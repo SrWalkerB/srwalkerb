@@ -20,3 +20,13 @@
 ## 🤝 Open source contributions
 
 - [**Romeu SQL**](https://github.com/srviniaviz/romeu-sql), a desktop SQL workspace (Tauri + React): [merged PRs](https://github.com/srviniaviz/romeu-sql/pulls?q=is%3Apr+author%3ASrWalkerB+is%3Amerged) for user permissions, Linux in-app updates and Linux releases
+
+## 🧪 Other projects & demos
+
+- [**Duck Pomodoro**](https://github.com/SrWalkerB/duck-pomodoro) · [site](https://duck-pomodoro.vercel.app): offline Pomodoro app with tasks, history and stats
+- [**Transcribe**](https://github.com/SrWalkerB/transcribe-app) · [site](https://www.transcribeapp.space/): desktop app that transcribes videos locally with Whisper
+- [**Duck Migration**](https://github.com/SrWalkerB/duck-migration-mongo-tools-app) · [site](https://duck-migration-landing.vercel.app/): offline desktop tool to migrate data between MongoDB instances
+- [**car-simulator**](https://github.com/SrWalkerB/car-simulator): rally driving demo in Godot
+- [**duck-whiteboard**](https://github.com/SrWalkerB/duck-whiteboard): hand-drawn style whiteboard for system design
+- [**rust-disc-image**](https://github.com/SrWalkerB/rust-disc-image): Rust libraries for reading optical disc images
+- [**tv-pai**](https://github.com/SrWalkerB/tv-pai): phone remote for my parents' Fire TV Stick and LG TV
