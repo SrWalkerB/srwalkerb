@@ -22,6 +22,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**AMEONI**](https://github.com/SrWalkerB/ameoni) · [play](https://srwalkerb.github.io/ameoni/) | Browser game: escape a giant mechanical oni in a retro-futuristic rally car, through a rainy neon city | TypeScript, Three.js |
 | [**duck-shell**](https://github.com/SrWalkerB/duck-shell) | Lightweight, good-looking desktop for Fedora and Arch, on top of KWin | QML |
 | [**duck-office**](https://github.com/SrWalkerB/duck-office) | Native, performance-focused office suite. First app: Duck Sheets, built to open huge spreadsheets | Rust |
 | [**DuckHQ**](https://github.com/SrWalkerB/duckhq) · [site](https://srwalkerb.github.io/duckhq/) | Free, ad-free reader and organizer for comics, manga and webtoons on Android | Kotlin |
